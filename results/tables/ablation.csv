@@ -1,0 +1,3 @@
+features,RMSE,R2
+Basic observed features,0.5262289935548439,0.15528816464290496
+Plus occupation and industry,0.47906559126077947,0.2999178708134205
