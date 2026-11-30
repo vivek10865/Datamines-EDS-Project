@@ -39,6 +39,8 @@ Watch the project demonstration (problem statement, dataset, methodology, implem
 
 Direct link: https://youtu.be/5aKxToFJaPs
 
+Video file: [video/Datamines_Demo.mp4](video/Datamines_Demo.mp4)
+
 ## Team
 | Member | Roll number | Assigned review and explanation area |
 |---|---|---|
