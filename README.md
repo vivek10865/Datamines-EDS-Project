@@ -48,7 +48,7 @@ Direct link: VIDEO_URL
 | Chalasani Vivek | SE24UMCS002 | ML algorithms and workflow |
 | Kommineni Bhanutej | SE24UMCS036 | Subgroups, visualizations and conclusions |
 
-AI was used for syntax only.
+AI was used for syntax only. Claude was used only for uploading the project to GitHub.
 
 ## References
 - [Applied Causal Inference Powered by ML and AI](https://causalml-book.org/)
