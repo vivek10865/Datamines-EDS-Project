@@ -35,9 +35,9 @@ The dataset is included at [data/wage2015_subsample_inference.csv](data/wage2015
 ## Demonstration video
 Watch the project demonstration (problem statement, dataset, methodology, implementation, results and key findings):
 
-[![Project demo](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](VIDEO_URL)
+[![Project demo](https://img.youtube.com/vi/5aKxToFJaPs/hqdefault.jpg)](https://youtu.be/5aKxToFJaPs)
 
-Direct link: VIDEO_URL
+Direct link: https://youtu.be/5aKxToFJaPs
 
 ## Team
 | Member | Roll number | Assigned review and explanation area |
